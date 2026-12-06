@@ -1,0 +1,11 @@
+test_decoders (test_obd.Tests.test_decoders) ... ok
+test_simulator (test_obd.Tests.test_simulator) ... ok
+test_tcp (test_obd.Tests.test_tcp) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.204s
+
+OK
+
+Tkinter GUI simulator smoke test: passed (connection, live data, CSV logging, DTC read, readiness, clear, disconnect).
+Test environment: Linux with virtual X display. Windows executable and physical adapters not tested.
