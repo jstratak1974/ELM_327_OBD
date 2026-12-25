@@ -8,7 +8,7 @@ Windows-focused Python/Tkinter application for standard OBD-II/EOBD diagnostics 
 2. Extract the entire ZIP to a writable folder.
 3. Run `install.bat`, then `run.bat`.
 4. To create a standalone executable, run `build.bat`. Output: `dist\ELM327_Diagnostic_Studio.exe`. Build on Windows; the executable is not included in the ZIP.
-5. Choose **Simulator** and Connect to try the workflow without a car.
+
 
 Manual commands: `python -m pip install -r requirements.txt`, `python app.py`, `python -m unittest -v test_obd`.
 
@@ -21,9 +21,8 @@ Park safely and apply the parking brake. Insert the adapter in the vehicle OBD-I
 | Bluetooth Classic SPP | Pair in Windows Bluetooth settings; consult adapter instructions for pairing PIN. In Bluetooth settings > More Bluetooth settings > COM Ports, identify outgoing COM. Select port, typically 38400 baud; try the adapter's documented rate. |
 | Wi-Fi TCP | Join the adapter's Wi-Fi network. Enter adapter IP and TCP port, frequently `192.168.0.10:35000` but not guaranteed. No virtual COM bridge needed. |
 | USB serial | Install adapter's USB serial driver if needed, select assigned COM port and baud. |
-| Simulator | Select and connect without hardware. All results synthetic. |
 
-BLE-only (Bluetooth Low Energy/GATT) dongles are not supported. Wi-Fi and Bluetooth are distinct adapter variants; the linked Skroutz listing is Wi-Fi. The application cannot convert a Wi-Fi-only adapter to Bluetooth. Close other diagnostic apps before connecting. Disconnect adapter after use to reduce battery drain/security exposure.
+
 
 ## Features
 
